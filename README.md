@@ -42,9 +42,3 @@ Source:
 https://github.com/python/cpython
 
 ---
-
-## ⚙️ Installation
-
-```bash
-pip install torch transformers
-git clone https://github.com/python/cpython.git
